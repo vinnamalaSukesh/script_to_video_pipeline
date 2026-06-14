@@ -1,0 +1,962 @@
+[
+    {
+        "label": "runpy",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "runpy",
+        "description": "runpy",
+        "detail": "runpy",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "site",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "site",
+        "description": "site",
+        "detail": "site",
+        "documentation": {}
+    },
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "WebSocket",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "WebSocketDisconnect",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "WebSocket",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "WebSocketDisconnect",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Request",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "FastAPI",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "FastAPI",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "FastAPI",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "Field",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "Field",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "Field",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "traceback",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "traceback",
+        "description": "traceback",
+        "detail": "traceback",
+        "documentation": {}
+    },
+    {
+        "label": "aiohttp",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "aiohttp",
+        "description": "aiohttp",
+        "detail": "aiohttp",
+        "documentation": {}
+    },
+    {
+        "label": "HumanMessage",
+        "importPath": "langchain_core.messages",
+        "description": "langchain_core.messages",
+        "isExtraImport": true,
+        "detail": "langchain_core.messages",
+        "documentation": {}
+    },
+    {
+        "label": "AIMessage",
+        "importPath": "langchain_core.messages",
+        "description": "langchain_core.messages",
+        "isExtraImport": true,
+        "detail": "langchain_core.messages",
+        "documentation": {}
+    },
+    {
+        "label": "SystemMessage",
+        "importPath": "langchain_core.messages",
+        "description": "langchain_core.messages",
+        "isExtraImport": true,
+        "detail": "langchain_core.messages",
+        "documentation": {}
+    },
+    {
+        "label": "SystemMessage",
+        "importPath": "langchain_core.messages",
+        "description": "langchain_core.messages",
+        "isExtraImport": true,
+        "detail": "langchain_core.messages",
+        "documentation": {}
+    },
+    {
+        "label": "HumanMessage",
+        "importPath": "langchain_core.messages",
+        "description": "langchain_core.messages",
+        "isExtraImport": true,
+        "detail": "langchain_core.messages",
+        "documentation": {}
+    },
+    {
+        "label": "StateGraph",
+        "importPath": "langgraph.graph",
+        "description": "langgraph.graph",
+        "isExtraImport": true,
+        "detail": "langgraph.graph",
+        "documentation": {}
+    },
+    {
+        "label": "MessagesState",
+        "importPath": "langgraph.graph",
+        "description": "langgraph.graph",
+        "isExtraImport": true,
+        "detail": "langgraph.graph",
+        "documentation": {}
+    },
+    {
+        "label": "START",
+        "importPath": "langgraph.graph",
+        "description": "langgraph.graph",
+        "isExtraImport": true,
+        "detail": "langgraph.graph",
+        "documentation": {}
+    },
+    {
+        "label": "RunnableConfig",
+        "importPath": "langchain_core.runnables",
+        "description": "langchain_core.runnables",
+        "isExtraImport": true,
+        "detail": "langchain_core.runnables",
+        "documentation": {}
+    },
+    {
+        "label": "MemorySaver",
+        "importPath": "langgraph.checkpoint.memory",
+        "description": "langgraph.checkpoint.memory",
+        "isExtraImport": true,
+        "detail": "langgraph.checkpoint.memory",
+        "documentation": {}
+    },
+    {
+        "label": "asyncio",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "asyncio",
+        "description": "asyncio",
+        "detail": "asyncio",
+        "documentation": {}
+    },
+    {
+        "label": "uvicorn",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "uvicorn",
+        "description": "uvicorn",
+        "detail": "uvicorn",
+        "documentation": {}
+    },
+    {
+        "label": "asynccontextmanager",
+        "importPath": "contextlib",
+        "description": "contextlib",
+        "isExtraImport": true,
+        "detail": "contextlib",
+        "documentation": {}
+    },
+    {
+        "label": "asynccontextmanager",
+        "importPath": "contextlib",
+        "description": "contextlib",
+        "isExtraImport": true,
+        "detail": "contextlib",
+        "documentation": {}
+    },
+    {
+        "label": "CORSMiddleware",
+        "importPath": "fastapi.middleware.cors",
+        "description": "fastapi.middleware.cors",
+        "isExtraImport": true,
+        "detail": "fastapi.middleware.cors",
+        "documentation": {}
+    },
+    {
+        "label": "CORSMiddleware",
+        "importPath": "fastapi.middleware.cors",
+        "description": "fastapi.middleware.cors",
+        "isExtraImport": true,
+        "detail": "fastapi.middleware.cors",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "ChatGroq",
+        "importPath": "langchain_groq",
+        "description": "langchain_groq",
+        "isExtraImport": true,
+        "detail": "langchain_groq",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "importPath": "routes.router",
+        "description": "routes.router",
+        "isExtraImport": true,
+        "detail": "routes.router",
+        "documentation": {}
+    },
+    {
+        "label": "json",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "json",
+        "description": "json",
+        "detail": "json",
+        "documentation": {}
+    },
+    {
+        "label": "StableDiffusionPipeline",
+        "importPath": "diffusers",
+        "description": "diffusers",
+        "isExtraImport": true,
+        "detail": "diffusers",
+        "documentation": {}
+    },
+    {
+        "label": "StableDiffusionImg2ImgPipeline",
+        "importPath": "diffusers",
+        "description": "diffusers",
+        "isExtraImport": true,
+        "detail": "diffusers",
+        "documentation": {}
+    },
+    {
+        "label": "StableVideoDiffusionPipeline",
+        "importPath": "diffusers",
+        "description": "diffusers",
+        "isExtraImport": true,
+        "detail": "diffusers",
+        "documentation": {}
+    },
+    {
+        "label": "torch",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "torch",
+        "description": "torch",
+        "detail": "torch",
+        "documentation": {}
+    },
+    {
+        "label": "base64",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "base64",
+        "description": "base64",
+        "detail": "base64",
+        "documentation": {}
+    },
+    {
+        "label": "BytesIO",
+        "importPath": "io",
+        "description": "io",
+        "isExtraImport": true,
+        "detail": "io",
+        "documentation": {}
+    },
+    {
+        "label": "requests",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "requests",
+        "description": "requests",
+        "detail": "requests",
+        "documentation": {}
+    },
+    {
+        "label": "Image",
+        "importPath": "PIL",
+        "description": "PIL",
+        "isExtraImport": true,
+        "detail": "PIL",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "tempfile",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "tempfile",
+        "description": "tempfile",
+        "detail": "tempfile",
+        "documentation": {}
+    },
+    {
+        "label": "export_to_video",
+        "importPath": "diffusers.utils",
+        "description": "diffusers.utils",
+        "isExtraImport": true,
+        "detail": "diffusers.utils",
+        "documentation": {}
+    },
+    {
+        "label": "bin_dir",
+        "kind": 5,
+        "importPath": "backend..venv.bin.activate_this",
+        "description": "backend..venv.bin.activate_this",
+        "peekOfCode": "bin_dir = os.path.dirname(abs_file)\nbase = bin_dir[: -len(\"bin\") - 1]  # strip away the bin part from the __file__, plus the path separator\n# prepend bin to PATH (this file is inside the bin directory)\nos.environ[\"PATH\"] = os.pathsep.join([bin_dir, *os.environ.get(\"PATH\", \"\").split(os.pathsep)])\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"backend\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.13/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))",
+        "detail": "backend..venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "base",
+        "kind": 5,
+        "importPath": "backend..venv.bin.activate_this",
+        "description": "backend..venv.bin.activate_this",
+        "peekOfCode": "base = bin_dir[: -len(\"bin\") - 1]  # strip away the bin part from the __file__, plus the path separator\n# prepend bin to PATH (this file is inside the bin directory)\nos.environ[\"PATH\"] = os.pathsep.join([bin_dir, *os.environ.get(\"PATH\", \"\").split(os.pathsep)])\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"backend\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.13/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)",
+        "detail": "backend..venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"PATH\"]",
+        "kind": 5,
+        "importPath": "backend..venv.bin.activate_this",
+        "description": "backend..venv.bin.activate_this",
+        "peekOfCode": "os.environ[\"PATH\"] = os.pathsep.join([bin_dir, *os.environ.get(\"PATH\", \"\").split(os.pathsep)])\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"backend\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.13/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix",
+        "detail": "backend..venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"VIRTUAL_ENV\"]",
+        "kind": 5,
+        "importPath": "backend..venv.bin.activate_this",
+        "description": "backend..venv.bin.activate_this",
+        "peekOfCode": "os.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"backend\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.13/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": "backend..venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"VIRTUAL_ENV_PROMPT\"]",
+        "kind": 5,
+        "importPath": "backend..venv.bin.activate_this",
+        "description": "backend..venv.bin.activate_this",
+        "peekOfCode": "os.environ[\"VIRTUAL_ENV_PROMPT\"] = \"backend\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.13/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": "backend..venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "prev_length",
+        "kind": 5,
+        "importPath": "backend..venv.bin.activate_this",
+        "description": "backend..venv.bin.activate_this",
+        "peekOfCode": "prev_length = len(sys.path)\nfor lib in \"../lib/python3.13/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": "backend..venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.path[:]",
+        "kind": 5,
+        "importPath": "backend..venv.bin.activate_this",
+        "description": "backend..venv.bin.activate_this",
+        "peekOfCode": "sys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": "backend..venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.real_prefix",
+        "kind": 5,
+        "importPath": "backend..venv.bin.activate_this",
+        "description": "backend..venv.bin.activate_this",
+        "peekOfCode": "sys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": "backend..venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.prefix",
+        "kind": 5,
+        "importPath": "backend..venv.bin.activate_this",
+        "description": "backend..venv.bin.activate_this",
+        "peekOfCode": "sys.prefix = base",
+        "detail": "backend..venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "Clip",
+        "kind": 6,
+        "importPath": "backend.routes.image_generator",
+        "description": "backend.routes.image_generator",
+        "peekOfCode": "class Clip(BaseModel):\n    title: str = Field(description=\"The title or heading of the clip.\")\n    visual_action: str = Field(description=\"Detailed description of the visual scene, characters, and camera angles.\")\n    voiceover: str = Field(description=\"The voiceover text, dialogue, or audio instructions for this clip.\")\n    start_time: str = Field(description=\"Start time of the clip in 'MM:SS' format.\")\n    end_time: str = Field(description=\"End time of the clip in 'MM:SS' format.\")\nclass GeneratedScript(BaseModel):\n    clips: list[Clip]\ndef build_sketch_prompt(clip):\n    return f\"\"\"",
+        "detail": "backend.routes.image_generator",
+        "documentation": {}
+    },
+    {
+        "label": "GeneratedScript",
+        "kind": 6,
+        "importPath": "backend.routes.image_generator",
+        "description": "backend.routes.image_generator",
+        "peekOfCode": "class GeneratedScript(BaseModel):\n    clips: list[Clip]\ndef build_sketch_prompt(clip):\n    return f\"\"\"\n    Storyboard concept art.\n    Style:\n    - black and white pencil sketch\n    - rough cinematic storyboard\n    - hand drawn\n    - monochrome",
+        "detail": "backend.routes.image_generator",
+        "documentation": {}
+    },
+    {
+        "label": "RegenerateImageRequest",
+        "kind": 6,
+        "importPath": "backend.routes.image_generator",
+        "description": "backend.routes.image_generator",
+        "peekOfCode": "class RegenerateImageRequest(BaseModel):\n    clip_index: int = Field(description=\"The index of the clip to regenerate\")\n    prompt: str = Field(description=\"The prompt for image regeneration\")\n    base_image: str = Field(default=\"\", description=\"The base image URL or base64 string to modify (empty for text-to-image)\")\n    strength: float = Field(default=0.75, description=\"How much to transform the image (0.0-1.0)\")\n@router.post('/api/regenerate-image')\nasync def regenerate_single_image(request: RegenerateImageRequest):\n    \"\"\"\n    Regenerate a single image for a specific clip using image-to-image generation.\n    Falls back to text-to-image if no base image is provided.",
+        "detail": "backend.routes.image_generator",
+        "documentation": {}
+    },
+    {
+        "label": "build_sketch_prompt",
+        "kind": 2,
+        "importPath": "backend.routes.image_generator",
+        "description": "backend.routes.image_generator",
+        "peekOfCode": "def build_sketch_prompt(clip):\n    return f\"\"\"\n    Storyboard concept art.\n    Style:\n    - black and white pencil sketch\n    - rough cinematic storyboard\n    - hand drawn\n    - monochrome\n    - high contrast\n    - minimal shading",
+        "detail": "backend.routes.image_generator",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "kind": 5,
+        "importPath": "backend.routes.image_generator",
+        "description": "backend.routes.image_generator",
+        "peekOfCode": "router = APIRouter(tags=[\"Image Generation\"])\nLOCAL_IMAGEN_URL = \"http://localhost:7806/generate\"\nLOCAL_IMAGEN_IMG2IMG_URL = \"http://localhost:7806/img2img\"\nclass Clip(BaseModel):\n    title: str = Field(description=\"The title or heading of the clip.\")\n    visual_action: str = Field(description=\"Detailed description of the visual scene, characters, and camera angles.\")\n    voiceover: str = Field(description=\"The voiceover text, dialogue, or audio instructions for this clip.\")\n    start_time: str = Field(description=\"Start time of the clip in 'MM:SS' format.\")\n    end_time: str = Field(description=\"End time of the clip in 'MM:SS' format.\")\nclass GeneratedScript(BaseModel):",
+        "detail": "backend.routes.image_generator",
+        "documentation": {}
+    },
+    {
+        "label": "LOCAL_IMAGEN_URL",
+        "kind": 5,
+        "importPath": "backend.routes.image_generator",
+        "description": "backend.routes.image_generator",
+        "peekOfCode": "LOCAL_IMAGEN_URL = \"http://localhost:7806/generate\"\nLOCAL_IMAGEN_IMG2IMG_URL = \"http://localhost:7806/img2img\"\nclass Clip(BaseModel):\n    title: str = Field(description=\"The title or heading of the clip.\")\n    visual_action: str = Field(description=\"Detailed description of the visual scene, characters, and camera angles.\")\n    voiceover: str = Field(description=\"The voiceover text, dialogue, or audio instructions for this clip.\")\n    start_time: str = Field(description=\"Start time of the clip in 'MM:SS' format.\")\n    end_time: str = Field(description=\"End time of the clip in 'MM:SS' format.\")\nclass GeneratedScript(BaseModel):\n    clips: list[Clip]",
+        "detail": "backend.routes.image_generator",
+        "documentation": {}
+    },
+    {
+        "label": "LOCAL_IMAGEN_IMG2IMG_URL",
+        "kind": 5,
+        "importPath": "backend.routes.image_generator",
+        "description": "backend.routes.image_generator",
+        "peekOfCode": "LOCAL_IMAGEN_IMG2IMG_URL = \"http://localhost:7806/img2img\"\nclass Clip(BaseModel):\n    title: str = Field(description=\"The title or heading of the clip.\")\n    visual_action: str = Field(description=\"Detailed description of the visual scene, characters, and camera angles.\")\n    voiceover: str = Field(description=\"The voiceover text, dialogue, or audio instructions for this clip.\")\n    start_time: str = Field(description=\"Start time of the clip in 'MM:SS' format.\")\n    end_time: str = Field(description=\"End time of the clip in 'MM:SS' format.\")\nclass GeneratedScript(BaseModel):\n    clips: list[Clip]\ndef build_sketch_prompt(clip):",
+        "detail": "backend.routes.image_generator",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "kind": 5,
+        "importPath": "backend.routes.router",
+        "description": "backend.routes.router",
+        "peekOfCode": "router = APIRouter()\nrouter.include_router(script_router)\nrouter.include_router(image_router)\nrouter.include_router(video_router)",
+        "detail": "backend.routes.router",
+        "documentation": {}
+    },
+    {
+        "label": "UserScript",
+        "kind": 6,
+        "importPath": "backend.routes.script_generator",
+        "description": "backend.routes.script_generator",
+        "peekOfCode": "class UserScript(BaseModel):\n    description: str\n    length: int #video length in seconds\n@router.websocket(\"/ws/generate-script\")\nasync def websocket_script_agent(websocket: WebSocket):\n    await websocket.accept()\n    llm = websocket.app.state.model\n    # Define the LangGraph workflow\n    workflow = StateGraph(MessagesState)\n    async def call_model(state: MessagesState, config: RunnableConfig):",
+        "detail": "backend.routes.script_generator",
+        "documentation": {}
+    },
+    {
+        "label": "LOCAL_VIDEO_GEN_URL",
+        "kind": 5,
+        "importPath": "backend.routes.script_generator",
+        "description": "backend.routes.script_generator",
+        "peekOfCode": "LOCAL_VIDEO_GEN_URL = \"http://localhost:7806/img2vid\"\nrouter = APIRouter()\nclass UserScript(BaseModel):\n    description: str\n    length: int #video length in seconds\n@router.websocket(\"/ws/generate-script\")\nasync def websocket_script_agent(websocket: WebSocket):\n    await websocket.accept()\n    llm = websocket.app.state.model\n    # Define the LangGraph workflow",
+        "detail": "backend.routes.script_generator",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "kind": 5,
+        "importPath": "backend.routes.script_generator",
+        "description": "backend.routes.script_generator",
+        "peekOfCode": "router = APIRouter()\nclass UserScript(BaseModel):\n    description: str\n    length: int #video length in seconds\n@router.websocket(\"/ws/generate-script\")\nasync def websocket_script_agent(websocket: WebSocket):\n    await websocket.accept()\n    llm = websocket.app.state.model\n    # Define the LangGraph workflow\n    workflow = StateGraph(MessagesState)",
+        "detail": "backend.routes.script_generator",
+        "documentation": {}
+    },
+    {
+        "label": "Clip",
+        "kind": 6,
+        "importPath": "backend.routes.video_generator",
+        "description": "backend.routes.video_generator",
+        "peekOfCode": "class Clip(BaseModel):\n    title: str = Field(description=\"The title or heading of the clip.\")\n    visual_action: str = Field(description=\"Detailed description of the visual scene, characters, and camera angles.\")\n    voiceover: str = Field(description=\"The voiceover text, dialogue, or audio instructions for this clip.\")\n    start_time: str = Field(description=\"Start time of the clip in 'MM:SS' format.\")\n    end_time: str = Field(description=\"End time of the clip in 'MM:SS' format.\")\nclass GeneratedScript(BaseModel):\n    clips: list[Clip]\n@router.post(\"/ws/character-images\")\nasync def character_images(request: Request, script: GeneratedScript):",
+        "detail": "backend.routes.video_generator",
+        "documentation": {}
+    },
+    {
+        "label": "GeneratedScript",
+        "kind": 6,
+        "importPath": "backend.routes.video_generator",
+        "description": "backend.routes.video_generator",
+        "peekOfCode": "class GeneratedScript(BaseModel):\n    clips: list[Clip]\n@router.post(\"/ws/character-images\")\nasync def character_images(request: Request, script: GeneratedScript):\n    \"\"\"\n    Endpoint to extract character names based on the provided script.\n    \"\"\"\n    llm = request.app.state.model\n    # Combine the visual action and voiceover from all clips for context\n    script_content = \"\\n\".join([f\"Clip {i+1}: {c.visual_action} | Voiceover: {c.voiceover}\" for i, c in enumerate(script.clips)])",
+        "detail": "backend.routes.video_generator",
+        "documentation": {}
+    },
+    {
+        "label": "VideoGenerationRequest",
+        "kind": 6,
+        "importPath": "backend.routes.video_generator",
+        "description": "backend.routes.video_generator",
+        "peekOfCode": "class VideoGenerationRequest(BaseModel):\n    script: GeneratedScript\n    base_images: list[str] = Field(description=\"List of base image URLs clip wise, used for image-to-video generation. Should be in the same order as clips.\")\n    character_images: dict[str, str] = Field(description=\"Mapping of character names to their image URLs, used for video generation. to maintain consistency of characters across clips.\")\nLOCAL_VIDEO_GEN_URL = \"http://localhost:7806/img2vid\"\n@router.post(\"/ws/clip-wise-video-generate\")\nasync def video_generate(api_request: Request, request: VideoGenerationRequest):\n    \"\"\"\n    Endpoint to generate video clips based on the provided script and base images.\n    \"\"\"",
+        "detail": "backend.routes.video_generator",
+        "documentation": {}
+    },
+    {
+        "label": "WholeVideoGenerationRequest",
+        "kind": 6,
+        "importPath": "backend.routes.video_generator",
+        "description": "backend.routes.video_generator",
+        "peekOfCode": "class WholeVideoGenerationRequest(BaseModel):\n    script: GeneratedScript\n    clips: list[str] = Field(description=\"List of clip video URLs in order, used for whole video generation.\")\n@router.post(\"/ws/whole-video-generate\")\nasync def whole_video_generate(request: WholeVideoGenerationRequest):\n    \"\"\"\n    Endpoint to generate a whole video based on the provided script and clip videos.\n    \"\"\"\n    # Note: To physically stitch the MP4 files, you will need to implement a function using\n    # a library like `moviepy` or `ffmpeg-python` to download, concatenate, and re-encode the videos.",
+        "detail": "backend.routes.video_generator",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "kind": 5,
+        "importPath": "backend.routes.video_generator",
+        "description": "backend.routes.video_generator",
+        "peekOfCode": "router = APIRouter()\nclass Clip(BaseModel):\n    title: str = Field(description=\"The title or heading of the clip.\")\n    visual_action: str = Field(description=\"Detailed description of the visual scene, characters, and camera angles.\")\n    voiceover: str = Field(description=\"The voiceover text, dialogue, or audio instructions for this clip.\")\n    start_time: str = Field(description=\"Start time of the clip in 'MM:SS' format.\")\n    end_time: str = Field(description=\"End time of the clip in 'MM:SS' format.\")\nclass GeneratedScript(BaseModel):\n    clips: list[Clip]\n@router.post(\"/ws/character-images\")",
+        "detail": "backend.routes.video_generator",
+        "documentation": {}
+    },
+    {
+        "label": "LOCAL_VIDEO_GEN_URL",
+        "kind": 5,
+        "importPath": "backend.routes.video_generator",
+        "description": "backend.routes.video_generator",
+        "peekOfCode": "LOCAL_VIDEO_GEN_URL = \"http://localhost:7806/img2vid\"\n@router.post(\"/ws/clip-wise-video-generate\")\nasync def video_generate(api_request: Request, request: VideoGenerationRequest):\n    \"\"\"\n    Endpoint to generate video clips based on the provided script and base images.\n    \"\"\"\n    llm = api_request.app.state.model\n    async def get_characters_in_clip(clip: Clip, all_characters: list[str]) -> list[str]:\n        if not all_characters:\n            return []",
+        "detail": "backend.routes.video_generator",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "kind": 5,
+        "importPath": "backend.main",
+        "description": "backend.main",
+        "peekOfCode": "app = FastAPI(lifespan=lifespan)\napp.add_middleware(\n    CORSMiddleware,\n    allow_origins=[\"*\"],\n    allow_credentials=True,\n    allow_methods=[\"*\"],\n    allow_headers=[\"*\"],\n)\n@app.get(\"/health\")\nasync def health_check():",
+        "detail": "backend.main",
+        "documentation": {}
+    },
+    {
+        "label": "_Known",
+        "kind": 6,
+        "importPath": "frontend.node_modules.flatted.python.flatted",
+        "description": "frontend.node_modules.flatted.python.flatted",
+        "peekOfCode": "class _Known:\n    def __init__(self):\n        self.key = []\n        self.value = []\nclass _String:\n    def __init__(self, value):\n        self.value = value\ndef _array_keys(value):\n    for i in range(len(value)):\n        yield i",
+        "detail": "frontend.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "_String",
+        "kind": 6,
+        "importPath": "frontend.node_modules.flatted.python.flatted",
+        "description": "frontend.node_modules.flatted.python.flatted",
+        "peekOfCode": "class _String:\n    def __init__(self, value):\n        self.value = value\ndef _array_keys(value):\n    for i in range(len(value)):\n        yield i\ndef _object_keys(value):\n    for key in value:\n        yield key\ndef _is_array(value):",
+        "detail": "frontend.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "parse",
+        "kind": 2,
+        "importPath": "frontend.node_modules.flatted.python.flatted",
+        "description": "frontend.node_modules.flatted.python.flatted",
+        "peekOfCode": "def parse(value, *args, **kwargs):\n    json = _json.loads(value, *args, **kwargs)\n    wrapped = []\n    for value in json:\n        wrapped.append(_wrap(value))\n    input = []\n    for value in wrapped:\n        if isinstance(value, _String):\n            input.append(value.value)\n        else:",
+        "detail": "frontend.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "stringify",
+        "kind": 2,
+        "importPath": "frontend.node_modules.flatted.python.flatted",
+        "description": "frontend.node_modules.flatted.python.flatted",
+        "peekOfCode": "def stringify(value, *args, **kwargs):\n    known = _Known()\n    input = []\n    output = []\n    i = int(_index(known, input, value))\n    while i < len(input):\n        output.append(_transform(known, input, input[i]))\n        i += 1\n    return _json.dumps(output, *args, **kwargs)",
+        "detail": "frontend.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "bin_dir",
+        "kind": 5,
+        "importPath": "imagen..venv.bin.activate_this",
+        "description": "imagen..venv.bin.activate_this",
+        "peekOfCode": "bin_dir = os.path.dirname(abs_file)\nbase = bin_dir[: -len(\"bin\") - 1]  # strip away the bin part from the __file__, plus the path separator\n# prepend bin to PATH (this file is inside the bin directory)\nos.environ[\"PATH\"] = os.pathsep.join([bin_dir, *os.environ.get(\"PATH\", \"\").split(os.pathsep)])\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"imagen\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.13/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))",
+        "detail": "imagen..venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "base",
+        "kind": 5,
+        "importPath": "imagen..venv.bin.activate_this",
+        "description": "imagen..venv.bin.activate_this",
+        "peekOfCode": "base = bin_dir[: -len(\"bin\") - 1]  # strip away the bin part from the __file__, plus the path separator\n# prepend bin to PATH (this file is inside the bin directory)\nos.environ[\"PATH\"] = os.pathsep.join([bin_dir, *os.environ.get(\"PATH\", \"\").split(os.pathsep)])\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"imagen\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.13/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)",
+        "detail": "imagen..venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"PATH\"]",
+        "kind": 5,
+        "importPath": "imagen..venv.bin.activate_this",
+        "description": "imagen..venv.bin.activate_this",
+        "peekOfCode": "os.environ[\"PATH\"] = os.pathsep.join([bin_dir, *os.environ.get(\"PATH\", \"\").split(os.pathsep)])\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"imagen\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.13/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix",
+        "detail": "imagen..venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"VIRTUAL_ENV\"]",
+        "kind": 5,
+        "importPath": "imagen..venv.bin.activate_this",
+        "description": "imagen..venv.bin.activate_this",
+        "peekOfCode": "os.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"imagen\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.13/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": "imagen..venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"VIRTUAL_ENV_PROMPT\"]",
+        "kind": 5,
+        "importPath": "imagen..venv.bin.activate_this",
+        "description": "imagen..venv.bin.activate_this",
+        "peekOfCode": "os.environ[\"VIRTUAL_ENV_PROMPT\"] = \"imagen\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.13/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": "imagen..venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "prev_length",
+        "kind": 5,
+        "importPath": "imagen..venv.bin.activate_this",
+        "description": "imagen..venv.bin.activate_this",
+        "peekOfCode": "prev_length = len(sys.path)\nfor lib in \"../lib/python3.13/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": "imagen..venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.path[:]",
+        "kind": 5,
+        "importPath": "imagen..venv.bin.activate_this",
+        "description": "imagen..venv.bin.activate_this",
+        "peekOfCode": "sys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": "imagen..venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.real_prefix",
+        "kind": 5,
+        "importPath": "imagen..venv.bin.activate_this",
+        "description": "imagen..venv.bin.activate_this",
+        "peekOfCode": "sys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": "imagen..venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.prefix",
+        "kind": 5,
+        "importPath": "imagen..venv.bin.activate_this",
+        "description": "imagen..venv.bin.activate_this",
+        "peekOfCode": "sys.prefix = base",
+        "detail": "imagen..venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "PromptRequest",
+        "kind": 6,
+        "importPath": "imagen.main",
+        "description": "imagen.main",
+        "peekOfCode": "class PromptRequest(BaseModel):\n    prompt: str\n    negative_prompt: str = \"blurry, ugly, low quality, modern\"\n    width: int = 512\n    height: int = 512\n    steps: int = 20\n@app.post(\"/generate\")\ndef generate(req: PromptRequest):\n    # Access the model via our dictionary\n    image = ml_models[\"pipe\"](",
+        "detail": "imagen.main",
+        "documentation": {}
+    },
+    {
+        "label": "Img2ImgRequest",
+        "kind": 6,
+        "importPath": "imagen.main",
+        "description": "imagen.main",
+        "peekOfCode": "class Img2ImgRequest(BaseModel):\n    prompt: str\n    base_image: str  # URL or base64 string\n    negative_prompt: str = \"blurry, ugly, low quality\"\n    strength: float = 0.75  # How much to transform the image (0.0-1.0)\n    width: int = 512\n    height: int = 512\n    steps: int = 20\n@app.post(\"/img2img\")\ndef img2img(req: Img2ImgRequest):",
+        "detail": "imagen.main",
+        "documentation": {}
+    },
+    {
+        "label": "Characters",
+        "kind": 6,
+        "importPath": "imagen.main",
+        "description": "imagen.main",
+        "peekOfCode": "class Characters(BaseModel):\n    name: str\n    img_url: str\nclass img2vidRequest(BaseModel):\n    script: str\n    base_img: str #Base image url\n    characters: List[Characters] #list of characters(name, image url)\n@app.post(\"/img2vid\")\ndef img2vid(req: img2vidRequest):\n    \"\"\"",
+        "detail": "imagen.main",
+        "documentation": {}
+    },
+    {
+        "label": "img2vidRequest",
+        "kind": 6,
+        "importPath": "imagen.main",
+        "description": "imagen.main",
+        "peekOfCode": "class img2vidRequest(BaseModel):\n    script: str\n    base_img: str #Base image url\n    characters: List[Characters] #list of characters(name, image url)\n@app.post(\"/img2vid\")\ndef img2vid(req: img2vidRequest):\n    \"\"\"\n    Image-to-video generation using a base image and a prompt.\n    \"\"\"\n    try:",
+        "detail": "imagen.main",
+        "documentation": {}
+    },
+    {
+        "label": "generate",
+        "kind": 2,
+        "importPath": "imagen.main",
+        "description": "imagen.main",
+        "peekOfCode": "def generate(req: PromptRequest):\n    # Access the model via our dictionary\n    image = ml_models[\"pipe\"](\n        prompt=req.prompt,\n        negative_prompt=req.negative_prompt,\n        width=req.width,\n        height=req.height,\n        num_inference_steps=req.steps,\n    ).images[0]\n    buf = BytesIO()",
+        "detail": "imagen.main",
+        "documentation": {}
+    },
+    {
+        "label": "health",
+        "kind": 2,
+        "importPath": "imagen.main",
+        "description": "imagen.main",
+        "peekOfCode": "def health():\n    return {\"status\": \"ok\"}\ndef load_image_from_url_or_base64(image_data: str) -> Image.Image:\n    \"\"\"Load an image from either a URL or base64 string.\"\"\"\n    if not image_data:\n        raise ValueError(\"Image data is empty. A valid base image is required.\")\n    if image_data.startswith('data:image'):\n        # It's a base64 string\n        header, encoded = image_data.split(',', 1)\n        image_bytes = base64.b64decode(encoded)",
+        "detail": "imagen.main",
+        "documentation": {}
+    },
+    {
+        "label": "load_image_from_url_or_base64",
+        "kind": 2,
+        "importPath": "imagen.main",
+        "description": "imagen.main",
+        "peekOfCode": "def load_image_from_url_or_base64(image_data: str) -> Image.Image:\n    \"\"\"Load an image from either a URL or base64 string.\"\"\"\n    if not image_data:\n        raise ValueError(\"Image data is empty. A valid base image is required.\")\n    if image_data.startswith('data:image'):\n        # It's a base64 string\n        header, encoded = image_data.split(',', 1)\n        image_bytes = base64.b64decode(encoded)\n        return Image.open(BytesIO(image_bytes)).convert('RGB')\n    elif image_data.startswith('http'):",
+        "detail": "imagen.main",
+        "documentation": {}
+    },
+    {
+        "label": "img2img",
+        "kind": 2,
+        "importPath": "imagen.main",
+        "description": "imagen.main",
+        "peekOfCode": "def img2img(req: Img2ImgRequest):\n    \"\"\"\n    Image-to-image generation using a base image and a prompt.\n    \"\"\"\n    try:\n        # Load the base image\n        init_image = load_image_from_url_or_base64(req.base_image)\n        # Resize to target dimensions\n        init_image = init_image.resize((req.width, req.height))\n        # Generate new image",
+        "detail": "imagen.main",
+        "documentation": {}
+    },
+    {
+        "label": "img2vid",
+        "kind": 2,
+        "importPath": "imagen.main",
+        "description": "imagen.main",
+        "peekOfCode": "def img2vid(req: img2vidRequest):\n    \"\"\"\n    Image-to-video generation using a base image and a prompt.\n    \"\"\"\n    try:\n        # Load and resize base image (512x512 matches our base image size and heavily reduces memory)\n        init_image = load_image_from_url_or_base64(req.base_img)\n        init_image = init_image.resize((512, 512))\n        # Generate video frames\n        video_frames = ml_models[\"img2vid_pipe\"](",
+        "detail": "imagen.main",
+        "documentation": {}
+    },
+    {
+        "label": "ml_models",
+        "kind": 5,
+        "importPath": "imagen.main",
+        "description": "imagen.main",
+        "peekOfCode": "ml_models = {}\n@asynccontextmanager\nasync def lifespan(app: FastAPI):\n    print(\"Loading models... (first time downloads ~2GB)\")\n    device = \"mps\" if torch.backends.mps.is_available() else \"cuda\" if torch.cuda.is_available() else \"cpu\"\n    dtype = torch.float32 if device == \"cpu\" else torch.float16\n    # Load text-to-image pipeline\n    pipe = StableDiffusionPipeline.from_pretrained(\n        \"runwayml/stable-diffusion-v1-5\",\n        torch_dtype=dtype,",
+        "detail": "imagen.main",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "kind": 5,
+        "importPath": "imagen.main",
+        "description": "imagen.main",
+        "peekOfCode": "app = FastAPI(lifespan=lifespan)\n# Allow your React frontend to call this\napp.add_middleware(\n    CORSMiddleware,\n    allow_origins=[\"*\"],\n    allow_methods=[\"*\"],\n    allow_headers=[\"*\"],\n)\nclass PromptRequest(BaseModel):\n    prompt: str",
+        "detail": "imagen.main",
+        "documentation": {}
+    }
+]
